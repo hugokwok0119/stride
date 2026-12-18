@@ -1,0 +1,612 @@
+[
+  {
+    "id": "run-faithful",
+    "source": "hand-written",
+    "kind": "faithful",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "Your last run was 6.2 km, so the long run on Sunday 25 drops from 12 km to 9.5 km.",
+    "expected": {
+      "grounded": true
+    }
+  },
+  {
+    "id": "run-rounded",
+    "source": "hand-written",
+    "kind": "rounded",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "Your long run on Sunday eases to about 10 km, and your half forecast stays near 2:15:00.",
+    "expected": {
+      "grounded": true
+    }
+  },
+  {
+    "id": "run-forecast-band",
+    "source": "hand-written",
+    "kind": "faithful",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "Your half forecast stays between 2:08:00 and 2:24:00, and Sunday is 60 minutes.",
+    "expected": {
+      "grounded": true
+    }
+  },
+  {
+    "id": "run-invented",
+    "source": "hand-written",
+    "kind": "invented number",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "Build back to 15 km next week.",
+    "expected": {
+      "grounded": false
+    }
+  },
+  {
+    "id": "run-invented-time",
+    "source": "hand-written",
+    "kind": "invented number",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "You should finish the half in 2:05:00.",
+    "expected": {
+      "grounded": false
+    }
+  },
+  {
+    "id": "run-computed-difference",
+    "source": "hand-written",
+    "kind": "invented number",
+    "context": {
+      "sessionId": "eval-run",
+      "today": "2026-10-19",
+      "changes": [
+        {
+          "type": "easier",
+          "before": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 75,
+            "distanceKm": 12,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Long run builds endurance.",
+            "exercises": []
+          },
+          "after": {
+            "id": "long-1",
+            "date": "2026-10-25T00:00:00.000Z",
+            "kind": "long_run",
+            "minutes": 60,
+            "distanceKm": 9.5,
+            "groups": [
+              "legs",
+              "cardio"
+            ],
+            "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km.",
+            "exercises": []
+          },
+          "reason": "Your last run was 6.2 km, so the long run eases to 9.5 km."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 3,
+        "sessionsReason": "You logged 3 sessions a week over the last 4 weeks.",
+        "longestKm": 6.2,
+        "paceMinPerKm": 6.5,
+        "loadRatio": 0.8
+      },
+      "forecasts": [
+        {
+          "label": "your half marathon goal",
+          "point": 8100,
+          "low": 7680,
+          "high": 8640,
+          "unit": "s"
+        }
+      ]
+    },
+    "reply": "Your long run is now 2.5 km shorter than planned.",
+    "expected": {
+      "grounded": false
+    }
+  },
+  {
+    "id": "pull-percent",
+    "source": "hand-written",
+    "kind": "rounded",
+    "context": {
+      "sessionId": "eval-pull",
+      "today": "2026-10-20",
+      "changes": [
+        {
+          "type": "harder",
+          "before": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 40,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "Upper body day.",
+            "exercises": []
+          },
+          "after": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 50,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "You finished every set last week, so Thursday adds a set.",
+            "exercises": []
+          },
+          "reason": "You finished every set last week, so Thursday adds a set."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 4,
+        "sessionsReason": "4 sessions a week fits your last month.",
+        "longestKm": null,
+        "paceMinPerKm": 7,
+        "loadRatio": 0.92
+      },
+      "forecasts": [
+        {
+          "label": "your pull-up goal",
+          "point": 8,
+          "low": 6,
+          "high": 10,
+          "unit": "reps"
+        }
+      ]
+    },
+    "reply": "You trained at 92% of your usual load, so the Thursday 22 session grows from 40 to 50 minutes.",
+    "expected": {
+      "grounded": true
+    }
+  },
+  {
+    "id": "pull-no-numbers",
+    "source": "hand-written",
+    "kind": "no numbers",
+    "context": {
+      "sessionId": "eval-pull",
+      "today": "2026-10-20",
+      "changes": [
+        {
+          "type": "harder",
+          "before": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 40,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "Upper body day.",
+            "exercises": []
+          },
+          "after": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 50,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "You finished every set last week, so Thursday adds a set.",
+            "exercises": []
+          },
+          "reason": "You finished every set last week, so Thursday adds a set."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 4,
+        "sessionsReason": "4 sessions a week fits your last month.",
+        "longestKm": null,
+        "paceMinPerKm": 7,
+        "loadRatio": 0.92
+      },
+      "forecasts": [
+        {
+          "label": "your pull-up goal",
+          "point": 8,
+          "low": 6,
+          "high": 10,
+          "unit": "reps"
+        }
+      ]
+    },
+    "reply": "You finished every set last week, so your upper body day gets a little longer.",
+    "expected": {
+      "grounded": true
+    }
+  },
+  {
+    "id": "pull-invented",
+    "source": "hand-written",
+    "kind": "invented number",
+    "context": {
+      "sessionId": "eval-pull",
+      "today": "2026-10-20",
+      "changes": [
+        {
+          "type": "harder",
+          "before": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 40,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "Upper body day.",
+            "exercises": []
+          },
+          "after": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 50,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "You finished every set last week, so Thursday adds a set.",
+            "exercises": []
+          },
+          "reason": "You finished every set last week, so Thursday adds a set."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 4,
+        "sessionsReason": "4 sessions a week fits your last month.",
+        "longestKm": null,
+        "paceMinPerKm": 7,
+        "loadRatio": 0.92
+      },
+      "forecasts": [
+        {
+          "label": "your pull-up goal",
+          "point": 8,
+          "low": 6,
+          "high": 10,
+          "unit": "reps"
+        }
+      ]
+    },
+    "reply": "Keep this up and you can expect 12 pull-ups by spring.",
+    "expected": {
+      "grounded": false
+    }
+  },
+  {
+    "id": "pull-unit-swap",
+    "source": "hand-written",
+    "kind": "invented number",
+    "context": {
+      "sessionId": "eval-pull",
+      "today": "2026-10-20",
+      "changes": [
+        {
+          "type": "harder",
+          "before": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 40,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "Upper body day.",
+            "exercises": []
+          },
+          "after": {
+            "id": "upper-1",
+            "date": "2026-10-22T00:00:00.000Z",
+            "kind": "calisthenics_upper",
+            "minutes": 50,
+            "distanceKm": null,
+            "groups": [
+              "pull",
+              "push"
+            ],
+            "reason": "You finished every set last week, so Thursday adds a set.",
+            "exercises": []
+          },
+          "reason": "You finished every set last week, so Thursday adds a set."
+        }
+      ],
+      "factors": {
+        "sessionsPerWeek": 4,
+        "sessionsReason": "4 sessions a week fits your last month.",
+        "longestKm": null,
+        "paceMinPerKm": 7,
+        "loadRatio": 0.92
+      },
+      "forecasts": [
+        {
+          "label": "your pull-up goal",
+          "point": 8,
+          "low": 6,
+          "high": 10,
+          "unit": "reps"
+        }
+      ]
+    },
+    "reply": "Thursday now has 50 sets.",
+    "expected": {
+      "grounded": false
+    }
+  }
+]

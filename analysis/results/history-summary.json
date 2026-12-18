@@ -1,0 +1,103 @@
+{
+  "runs": {
+    "folds": 26,
+    "mae_model": 0.21106411011367612,
+    "mae_last_value": 0.23499109729515055,
+    "mae_linear": 0.3142016909516554,
+    "mae_gain_low": -0.010670458450435134,
+    "mae_gain_high": 0.0629893232271513,
+    "current": {
+      "inside": 16,
+      "folds": 26,
+      "rate": 0.6153846153846154,
+      "low": 0.42534520039420076,
+      "high": 0.7757164048816557,
+      "consistent": false,
+      "interval_score": 1.0110371758111738
+    },
+    "rescaled": {
+      "inside": 19,
+      "folds": 26,
+      "rate": 0.7307692307692307,
+      "low": 0.5391659658023868,
+      "high": 0.8629572447493261,
+      "consistent": true,
+      "interval_score": 0.8564314207640066
+    },
+    "scale": 1.8185556020256628,
+    "by_gap": {
+      "0-7": {
+        "folds": 8,
+        "coverage_rate": 0.625,
+        "mae_model": 0.1500538627790248,
+        "mae_last_value": 0.19347258627646652
+      },
+      "8-28": {
+        "folds": 9,
+        "coverage_rate": 0.4444444444444444,
+        "mae_model": 0.26096868720254185,
+        "mae_last_value": 0.2728868945988096
+      },
+      "29+": {
+        "folds": 9,
+        "coverage_rate": 0.7777777777777778,
+        "mae_model": 0.21539086398894486,
+        "mae_last_value": 0.2340006431192107
+      }
+    },
+    "ahead": {
+      "28": {
+        "folds": 24,
+        "coverage_rate": 0.7916666666666666,
+        "mae_model": 0.20276535445413799,
+        "mae_last_value": 0.23477594009112882
+      },
+      "84": {
+        "folds": 24,
+        "coverage_rate": 0.8333333333333334,
+        "mae_model": 0.20851162730272663,
+        "mae_last_value": 0.24336047438407707
+      }
+    },
+    "by_rest": {
+      "50": {
+        "folds": 26,
+        "coverage_rate": 0.6153846153846154,
+        "mae_ratio": 0.8777001086267079
+      },
+      "60": {
+        "folds": 26,
+        "coverage_rate": 0.6153846153846154,
+        "mae_ratio": 0.8981791759054516
+      },
+      "70": {
+        "folds": 26,
+        "coverage_rate": 0.5384615384615384,
+        "mae_ratio": 0.9146828171695215
+      }
+    }
+  },
+  "weeks": {
+    "folds": 184,
+    "brier_model": 0.2272272522542756,
+    "brier_last": 0.33695652173913043,
+    "brier_linear": 0.24103068742665743,
+    "brier_base": 0.25197037917080517,
+    "count_mae_model": 0.856101886316123,
+    "count_mae_last": 0.8586956521739131,
+    "count_mae_linear": 0.8040772537013309,
+    "count_mae_base": 1.0213213248323325,
+    "blocks": 46,
+    "block_coverage": 0.8478260869565217,
+    "block_nominal": 0.9420153333669334
+  },
+  "forward": {
+    "runs": 0,
+    "coverage": null,
+    "mae_model": null,
+    "mae_last_value": null,
+    "weeks": 0,
+    "brier": null
+  },
+  "proposal": "widen"
+}
