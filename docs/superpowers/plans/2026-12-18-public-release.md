@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-> **Status:** approved by the owner on 2026-12-18 (see "Owner decisions"). Execution mode: subagent-driven.
+> **Status:** done 2026-12-18. Deployed to https://stride.hugohhkwok.workers.dev and published as github.com/hugokwok0119/stride (one fresh commit). Execution mode: subagent-driven.
 
 **Goal:** Move Stride from OpenAI Sites to Hugo's own Cloudflare account, with owner sign-in that cannot be forged, a read-only public demo on synthetic data, CI, and a fresh public repository.
 
@@ -232,4 +232,8 @@
 
 - Work ID: `stride-p4-public-release`
 - Approval: owner answers in the session on 2026-12-18 (memory `plan-4-owner-decisions`).
-- Status: in progress.
+- Status: done 2026-12-18. Tasks 0-7 complete; final whole-branch review found no Critical issue, and its four fix-now items landed in 75cae11.
+- Review fixes along the way: an open redirect in `/owner` (9bb2717), and `node:crypto` reaching the browser bundle through `lib/coach.ts` (42f8464).
+- Deployed: D1 `stride`, remote migrations applied, secrets `OPAQUE_ID_SECRET` and `OPERATOR_EMAILS` set, demo seeded (467 statements). Smoke: demo loads; every visitor POST and forged-header POST returns 401; ops returns 404; `/owner?return_to=/.//evil.com` redirects to `/`.
+- Owner still to do: create the Cloudflare Access application and fill `ACCESS_TEAM_DOMAIN` and `ACCESS_AUD`; set `GEMINI_API_KEY`; re-import the journal from Sites; confirm which option in `docs/deploy.md` lets the Access cookie reach `/api/*` and delete the other.
+- Follow-ups: D1 forecast log and live accuracy chart; visitor editing and visitor coach chat; demo re-seed schedule; branch protection; the deferred minors in the final review (token size cap, JWKS failure cache, demo Actuals, demo response caching).

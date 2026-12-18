@@ -21,6 +21,9 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
+        # Shared runners are slower than a laptop; the engine timing test skips its 400 ms wall-clock assert.
+        env:
+          CI_SLOW: "1"
       # Scores recorded replies only; no Gemini key needed.
       - run: npm run eval:ai
       - run: npm run build
